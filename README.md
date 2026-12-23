@@ -64,8 +64,8 @@
     </td>
     <td align="center" width="50%">
       <img src="https://github.com/user-attachments/assets/2a6bb687-8dfb-4ba0-8d92-8690b631db56" alt="เกียรติบัตร 2" width="100%" /><br/>
-      <b>ชื่อเกียรติบัตรที่ 2</b><br/>
-      <sub>หน่วยงานที่ออก / ปี พ.ศ.</sub>
+      <b>ประกวดแต่งหน้าโต่วอิน</b><br/>
+      <sub>รองชนะเลิศอันดับ3/ ปี พ.ศ.</sub>
     </td>
   </tr>
 </table>
