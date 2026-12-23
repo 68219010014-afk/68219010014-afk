@@ -1,4 +1,4 @@
-### 👋 สวัสดีครับ/ค่ะ! ยินดีต้อนรับสู่ GitHub ของฉัน | Welcome to my Profile
+### 👋Welcome to my Profile
 
 ![Status](https://img.shields.io/badge/Status-Student-blue?style=flat-square)
 ![College](https://img.shields.io/badge/Krabi%20Technical%20College-IT-0078D4?style=flat-square)
