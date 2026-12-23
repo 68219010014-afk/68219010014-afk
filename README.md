@@ -58,8 +58,7 @@
 <table>
   <tr>
     <td align="center" width="50%">
-       <img src="https://github.com/user-attachments/assets/08175e07-b27b-4c72-bcd6-14002715f02b" alt="เกียรติบัตร 1<img width="2048" height="1365" alt="IMG_1624" src="https://github.com/user-attachments/assets/609a455b-7cd6-4a22-a328-14401c17082f" />
-" width="100%" /><br/>
+       <img src="https://github.com/user-attachments/assets/08175e07-b27b-4c72-bcd6-14002715f02b" alt="เกียรติบัตร 1<img width="2048" height="1365" alt="IMG_1624" 
       <b>Google</b><br/>
       <sub>หน่วยงานที่ออก / ปี พ.ศ.</sub>
     </td>
