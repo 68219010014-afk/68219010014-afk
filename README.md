@@ -63,7 +63,7 @@
       <sub>หน่วยงานที่ออก / ปี พ.ศ.</sub>
     </td>
     <td align="center" width="50%">
-      <img src="https://github.com/user-attachments/assets/2a6bb687-8dfb-4ba0-8d92-8690b631db56" alt="เกียรติบัตร 2" width="100%" /><br/>
+      <img src="https://github.com/user-attachments/assets/08175e07-b27b-4c72-bcd6-14002715f02b" alt="เกียรติบัตร 2" width="100%" /><br/>
       <b>ประกวดแต่งหน้าโต่วอิน</b><br/>
       <sub>รองชนะเลิศอันดับ3/ ปี พ.ศ.</sub>
     </td>
