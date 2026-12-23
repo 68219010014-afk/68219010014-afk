@@ -1,3 +1,4 @@
+<img width="1768" height="926" alt="IMG_5143" src="https://github.com/user-attachments/assets/385266aa-bb5a-4e19-8b8f-315b9bce99ee" />
 ### 👋 สวัสดีครับ/ค่ะ! ยินดีต้อนรับสู่ GitHub ของฉัน | Welcome to my Profile
 
 ![Status](https://img.shields.io/badge/Status-Student-blue?style=flat-square)
@@ -76,5 +77,3 @@
 
 ---
 
-![Current Status](https://img.shields.io/badge/Current%20Status-Student%20at%20Krabi%20Technical%20College-blue?style=flat-square)
-![Open to Work](https://img.shields.io/badge/Open%20for-Internship%20%26%20Projects-success?style=flat-square)
