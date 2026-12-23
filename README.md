@@ -63,7 +63,7 @@
       <sub>หน่วยงานที่ออก / ปี พ.ศ.</sub>
     </td>
     <td align="center" width="50%">
-      <img src="https://via.placeholder.com/400x280?text=Certificate+2" alt="เกียรติบัตร 2" width="100%" /><br/>
+      <img src="https://github.com/user-attachments/assets/2a6bb687-8dfb-4ba0-8d92-8690b631db56" alt="เกียรติบัตร 2" width="100%" /><br/>
       <b>ชื่อเกียรติบัตรที่ 2</b><br/>
       <sub>หน่วยงานที่ออก / ปี พ.ศ.</sub>
     </td>
@@ -74,4 +74,3 @@
 
 ![Current Status](https://img.shields.io/badge/Current%20Status-Student%20at%20Krabi%20Technical%20College-blue?style=flat-square)
 ![Open to Work](https://img.shields.io/badge/Open%20for-Internship%20%26%20Projects-success?style=flat-square)
-
