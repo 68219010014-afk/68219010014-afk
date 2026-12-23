@@ -58,12 +58,13 @@
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="https://github.com/user-attachments/assets/385266aa-bb5a-4e19-8b8f-315b9bce99ee" alt="เกียรติบัตร 1" width="100%" /><br/>
+       <img src="https://github.com/user-attachments/assets/08175e07-b27b-4c72-bcd6-14002715f02b" alt="เกียรติบัตร 1<img width="2048" height="1365" alt="IMG_1624" src="https://github.com/user-attachments/assets/609a455b-7cd6-4a22-a328-14401c17082f" />
+" width="100%" /><br/>
       <b>Google</b><br/>
       <sub>หน่วยงานที่ออก / ปี พ.ศ.</sub>
     </td>
     <td align="center" width="50%">
-      <img src="https://github.com/user-attachments/assets/08175e07-b27b-4c72-bcd6-14002715f02b" alt="เกียรติบัตร 2" width="100%" /><br/>
+      <img src="https://github.com/user-attachments/assets/62cd2a5b-e8b7-4a1e-9f1d-a8e0834a3370" alt="เกียรติบัตร 2" width="100%" /><br/>
       <b>ประกวดแต่งหน้าโต่วอิน</b><br/>
       <sub>รองชนะเลิศอันดับ3/ ปี พ.ศ.</sub>
     </td>
@@ -74,3 +75,5 @@
 
 ![Current Status](https://img.shields.io/badge/Current%20Status-Student%20at%20Krabi%20Technical%20College-blue?style=flat-square)
 ![Open to Work](https://img.shields.io/badge/Open%20for-Internship%20%26%20Projects-success?style=flat-square)
+
+
