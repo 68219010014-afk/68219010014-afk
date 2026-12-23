@@ -59,7 +59,7 @@
   <tr>
     <td align="center" width="50%">
       <img src="https://github.com/user-attachments/assets/385266aa-bb5a-4e19-8b8f-315b9bce99ee" alt="เกียรติบัตร 1" width="100%" /><br/>
-      <b>ชื่อเกียรติบัตรที่ 1</b><br/>
+      <b>Google</b><br/>
       <sub>หน่วยงานที่ออก / ปี พ.ศ.</sub>
     </td>
     <td align="center" width="50%">
