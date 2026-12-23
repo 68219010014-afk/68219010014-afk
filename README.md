@@ -1,4 +1,3 @@
-<img width="1768" height="926" alt="IMG_5143" src="https://github.com/user-attachments/assets/385266aa-bb5a-4e19-8b8f-315b9bce99ee" />
 ### 👋 สวัสดีครับ/ค่ะ! ยินดีต้อนรับสู่ GitHub ของฉัน | Welcome to my Profile
 
 ![Status](https://img.shields.io/badge/Status-Student-blue?style=flat-square)
@@ -54,16 +53,12 @@
 
 ---
 
----
-
 ### 🏆 เกียรติบัตรและรางวัล (Certificates & Awards)
-
-> *(สามารถลากไฟล์รูปเกียรติบัตรมาวางในหน้าแก้ไข README เพื่อเปลี่ยนลิงก์รูปภาพได้เลยครับ)*
 
 <table>
   <tr>
     <td align="center" width="50%">
-      <img src="https://via.placeholder.com/400x280?text=Certificate+1" alt="เกียรติบัตร 1" width="100%" /><br/>
+      <img src="https://github.com/user-attachments/assets/385266aa-bb5a-4e19-8b8f-315b9bce99ee" alt="เกียรติบัตร 1" width="100%" /><br/>
       <b>ชื่อเกียรติบัตรที่ 1</b><br/>
       <sub>หน่วยงานที่ออก / ปี พ.ศ.</sub>
     </td>
@@ -76,4 +71,7 @@
 </table>
 
 ---
+
+![Current Status](https://img.shields.io/badge/Current%20Status-Student%20at%20Krabi%20Technical%20College-blue?style=flat-square)
+![Open to Work](https://img.shields.io/badge/Open%20for-Internship%20%26%20Projects-success?style=flat-square)
 
