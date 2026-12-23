@@ -53,14 +53,6 @@
 
 ---
 
-### 🚀 ผลงานของฉัน (Projects)
-
-| ชื่อโปรเจกต์ | รายละเอียด | ลิงก์ |
-| :--- | :--- | :---: |
-| **web014** | ผลงานเว็บไซต์และการฝึกเขียนโค้ด | [ดูโปรเจกต์](https://github.com/68219010014-afk/web014) |
-| **project_coco** | โปรเจกต์ส่วนตัว | [ดูโปรเจกต์](https://github.com/68219010014-afk/project_coco) |
-| **Work-Test-Pull-Request-2-1** | แบบฝึกหัด HTML และการใช้งาน Git | [ดูโปรเจกต์](https://github.com/68219010014-afk/Work-Test-Pull-Request-2-1) |
-
 ---
 
 ### 🏆 เกียรติบัตรและรางวัล (Certificates & Awards)
