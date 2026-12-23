@@ -60,12 +60,12 @@
     <td align="center" width="50%">
        <img src="https://github.com/user-attachments/assets/08175e07-b27b-4c72-bcd6-14002715f02b" alt="เกียรติบัตร 1<img width="2048" height="1365" alt="IMG_1624" 
       <b>Google</b><br/>
-      <sub>หน่วยงานที่ออก / ปี พ.ศ.</sub>
+      <sub>Introduction to Ai</sub>
     </td>
     <td align="center" width="50%">
       <img src="https://github.com/user-attachments/assets/62cd2a5b-e8b7-4a1e-9f1d-a8e0834a3370" alt="เกียรติบัตร 2" width="100%" /><br/>
       <b>ประกวดแต่งหน้าโต่วอิน</b><br/>
-      <sub>รองชนะเลิศอันดับ3/ ปี พ.ศ.</sub>
+      <sub>รองชนะเลิศอันดับ3</sub>
     </td>
   </tr>
 </table>
